@@ -16,3 +16,5 @@ src/.vuepress/dist/
 src/.vuepress/public/tasks/
 tasktable-data.json
 projects/task-panel/tests/local/
+
+private/
