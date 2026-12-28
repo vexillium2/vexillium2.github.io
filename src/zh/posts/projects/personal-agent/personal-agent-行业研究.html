@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Personal Agent 行业研究｜2026 年末产品地图</title>
+  <meta name="description" content="Personal Agent 的定义、2026 年末产品地图、竞争格局、个人开发机会与精选阅读。">
+  <style>
+    :root { --ink:#182c3c; --muted:#526675; --line:#cbd8de; --paper:#f7fafb; --surface:#fff; --blue:#123e5a; --teal:#086f70; --soft:#e9f3f3; --gold:#b47b20; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+    a { color:var(--teal); text-underline-offset:.18em; }
+    a:hover { color:var(--blue); }
+    :focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+    .shell { width:min(1120px,calc(100% - 40px)); margin:auto; }
+    header { background:var(--blue); color:white; padding:48px 0 42px; }
+    .masthead { display:flex; justify-content:space-between; gap:24px; align-items:start; border-bottom:1px solid #ffffff55; padding-bottom:17px; margin-bottom:42px; font-size:.86rem; }
+    .masthead strong { letter-spacing:.04em; }
+    .masthead span { color:#c6dde6; text-align:right; }
+    h1 { max-width:860px; margin:0; font-size:clamp(2.25rem,5vw,4.4rem); line-height:1.15; letter-spacing:-.045em; font-weight:730; }
+    .deck { max-width:730px; color:#dceaf0; font-size:1.15rem; line-height:1.65; margin:22px 0 0; }
+    .meta { display:flex; flex-wrap:wrap; gap:10px 24px; margin-top:38px; color:#bdd7e2; font-size:.85rem; }
+    nav { background:var(--surface); border-bottom:1px solid var(--line); }
+    nav .shell { display:flex; gap:25px; overflow:auto; white-space:nowrap; padding:12px 0; }
+    nav a { text-decoration:none; font-size:.9rem; font-weight:650; }
+    main { padding:30px 0 80px; }
+    section { scroll-margin-top:18px; border-top:1px solid var(--line); padding:45px 0; }
+    section:first-child { border-top:0; padding-top:14px; }
+    h2 { margin:0 0 18px; font-size:clamp(1.55rem,3vw,2.2rem); line-height:1.3; letter-spacing:-.025em; }
+    h3 { margin:26px 0 8px; font-size:1.15rem; }
+    p { max-width:790px; margin:0 0 17px; }
+    .lead { font-size:1.09rem; color:var(--blue); }
+    .note { color:var(--muted); font-size:.9rem; }
+    .ribbon { border-left:4px solid var(--teal); background:var(--soft); padding:18px 22px; max-width:820px; margin:24px 0; }
+    .ribbon p:last-child { margin:0; }
+    .findings { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin:25px 0 2px; }
+    .finding { border-top:3px solid var(--teal); padding-top:13px; }
+    .finding strong { display:block; font-size:1.08rem; line-height:1.4; }
+    .finding p { color:var(--muted); font-size:.92rem; margin:8px 0 0; }
+    .type-list { display:grid; grid-template-columns:repeat(2,1fr); gap:12px 28px; max-width:900px; margin-top:24px; }
+    .type-list article { padding:15px 0; border-top:1px solid var(--line); }
+    .type-list h3 { margin:0 0 3px; }
+    .type-list p { margin:0; color:var(--muted); font-size:.93rem; }
+    .toolrow { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin:25px 0 13px; }
+    .toolrow input { width:min(340px,100%); min-height:42px; padding:9px 12px; border:1px solid #a8bec8; background:white; color:var(--ink); border-radius:4px; font:inherit; }
+    .toolrow button { border:1px solid #a8bec8; background:white; color:var(--blue); min-height:42px; padding:8px 13px; border-radius:4px; font:inherit; cursor:pointer; }
+    .toolrow button[aria-pressed="true"] { background:var(--blue); border-color:var(--blue); color:white; }
+    .count { color:var(--muted); font-size:.9rem; margin-bottom:11px; }
+    .tablewrap { overflow-x:auto; background:white; border:1px solid var(--line); }
+    table { width:100%; border-collapse:collapse; text-align:left; }
+    .catalog { min-width:760px; }
+    th,td { padding:13px 16px; border-bottom:1px solid #e1e9ec; vertical-align:top; }
+    th { font-size:.78rem; letter-spacing:.035em; color:var(--muted); background:#edf3f5; position:sticky; top:0; }
+    tr:last-child td { border-bottom:0; }
+    td:first-child { font-weight:700; white-space:nowrap; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:3px; background:#e9f1f5; color:#345770; font-size:.78rem; white-space:nowrap; }
+    .pill.preview { background:#f7eedc; color:#735414; }
+    .sources { display:grid; grid-template-columns:repeat(2,1fr); gap:14px 28px; margin-top:20px; }
+    .source { padding:16px 0; border-top:1px solid var(--line); }
+    .source strong { display:block; line-height:1.45; }
+    .source p { color:var(--muted); font-size:.9rem; margin:4px 0 0; }
+    .source small { color:var(--gold); font-weight:700; }
+    .criteria { width:min(820px,100%); }
+    .criteria th { width:33%; }
+    footer { border-top:1px solid var(--line); padding:24px 0 45px; color:var(--muted); font-size:.86rem; }
+    @media(max-width:720px) { .shell { width:min(100% - 28px,1120px); } header { padding-top:30px; } .masthead { margin-bottom:30px; } .findings,.type-list,.sources { grid-template-columns:1fr; } section { padding:34px 0; } .toolrow { gap:7px; } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell">
+      <div class="masthead"><strong>Personal Agent / 行业研究</strong><span>研究日期 2026-12-01<br>桌面研究 · 版本 1.0</span></div>
+      <h1>个人智能体，<br>正在争夺哪一种入口？</h1>
+      <p class="deck">一份面向产品决策的产品地图：把常驻个人代理、任务交付型 Agent、浏览器与设备代理、自托管项目放在各自的位置，再判断个人开发者还能做什么。</p>
+      <div class="meta"><span>收录 31 个产品或项目</span><span>4 种产品形态</span><span>附 8 篇精选阅读</span></div>
+    </div>
+  </header>
+  <nav aria-label="报告导航"><div class="shell"><a href="#summary">结论</a><a href="#scope">定义与口径</a><a href="#landscape">竞争格局</a><a href="#catalog">产品目录</a><a href="#business">商业模式</a><a href="#decision">立项判断</a><a href="#reading">精选阅读</a></div></nav>
+  <main class="shell">
+    <section id="summary">
+      <h2>研究结论</h2>
+      <p class="lead">Personal Agent 的竞争，已从「谁更会回答」转向「谁能持续获得上下文、进入用户常用入口、可靠地替用户完成动作」。</p>
+      <div class="findings">
+        <div class="finding"><strong>入口正在分化</strong><p>聊天应用、消息、浏览器、桌面、手机和智能家居各自承接不同任务。相同模型能力不等于相同使用场景。</p></div>
+        <div class="finding"><strong>持续性是分水岭</strong><p>一次任务交付与长期记忆、定时运行、主动提醒是两种产品承诺；比较时应分开。</p></div>
+        <div class="finding"><strong>小团队要找任务缺口</strong><p>通用助手已有平台优势。切入点应由真实用户反复发生、现有工具仍需手工收尾的任务证明。</p></div>
+      </div>
+      <p style="margin-top:25px">市场正在加速，但公开数字反映的是供给侧热度。<a href="https://dealroom.co/charts/personal-ai-agent-startups">Dealroom 2026 年 9 月的数据整理</a>称，其市场地图收录 120 家公司及项目，其中 49 家被归为个人 Agent 初创公司；其统计的 2026 年融资额为 18 亿美元，且约 14 亿美元集中于 Instinct。该口径和融资集中度都不足以证明普通用户已有稳定需求，更不等于这 31 个产品的使用量。</p>
+      <p class="note">以上是基于公开资料的综合判断，并非统一任务实测或用户研究结论。尤其不能用模型排行榜、融资额、下载量和 GitHub Star 直接代表 Agent 任务成功率。</p>
+    </section>
+
+    <section id="scope">
+      <h2>定义与收录口径</h2>
+      <p>本文把 Personal Agent 定义为：接受个人目标，调用应用、网页、设备或文件执行多步动作，并在一次任务以外保留上下文、重复运行能力或持续工作环境的产品。某些任务型 Agent 缺少长期持续性，但会竞争同一个用户任务，因此纳入相邻比较。纯聊天机器人、只供开发者调用的框架、单一提示词包装和企业内部专用代理不计入核心目录。</p>
+      <div class="ribbon"><p><strong>关于「所有」：</strong>这个市场没有统一名录，也在快速改名、发布和下线。本报告列出截至 2026-12-01 核对到的 31 个有代表性的产品或项目，提供可检索目录；更长的外部索引见 <a href="https://dealroom.co/market-maps/ai-personal-executive-assistants/" target="_blank" rel="noopener noreferrer">Dealroom 的 120 家市场地图</a>和 <a href="https://rywalker.com/research/personal-agents-platforms" target="_blank" rel="noopener noreferrer">Ry Walker 的 45 个平台比较</a>。两份清单口径不同，均包含相邻品类，不能相加。</p></div>
+      <p>产品状态以被引用来源核对时为准。「预览」表示地域、邀请码或订阅资格可能限制访问。「目录来源」表示该行依据专题索引，尚未逐项完成官网复核。价格、权限和地区不在本报告中做实时承诺。</p>
+    </section>
+
+    <section id="landscape">
+      <h2>四种竞争形态</h2>
+      <div class="type-list">
+        <article><h3>常驻个人代理</h3><p>用记忆、日程和消息触达维持长期关系；价值在「下一次任务不用重新交代」。代表：Dots、Gemini Spark、Muse、Claude Duet、Poke。</p></article>
+        <article><h3>任务交付型 Agent</h3><p>从研究、规划到文档或应用交付，强调一次复杂任务的完成质量。代表：ChatGPT Work、Claude Cowork、Manus、Kimi Agent。</p></article>
+        <article><h3>浏览器与设备代理</h3><p>借已有网页、手机或家居环境代用户操作；重点是账号、界面、接管和动作确认。代表：Comet、Claude in Chrome、Perplexity Personal Computer、Alexa+。</p></article>
+        <article><h3>自托管与可配置代理</h3><p>用户或开发者运营运行时、模型和渠道；自由度更高，也承担安装、升级与恢复。代表：OpenClaw、Hermes Agent、Letta。</p></article>
+      </div>
+      <h3>竞争的四个关键变量</h3>
+      <p><strong>上下文：</strong>是用户每次手动上传，还是由邮件、日历、文件和历史任务持续形成？<strong>执行位置：</strong>云端电脑、浏览器、手机、本机还是家庭设备？<strong>控制：</strong>用户何时看见计划、授权动作、接管和撤销？<strong>经济性：</strong>付费买的是一次产物、持续待命，还是任务次数与资源消耗？这些变量比抽象的「模型最强」更接近个人用户的实际选择。</p>
+      <p class="note">依据：<a href="https://openai.com/index/introducing-dots/">OpenAI Dots</a>、<a href="https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/">Gemini Spark</a>、<a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent">Meta Muse</a>、<a href="https://rywalker.com/research/personal-agents-platforms">Personal Agents Platforms</a> 的产品说明与分类；上述四变量为本报告的分析框架。</p>
+    </section>
+
+    <section id="catalog">
+      <h2>产品目录</h2>
+      <p>目录按主要形态归类；一个产品可能横跨多个入口。每行的「看点」只是本次研究要继续核对的产品特征，来源链接可直达官网或所用索引。输入关键词或选择形态可缩小范围。</p>
+      <div class="toolrow" role="group" aria-label="筛选产品">
+        <input id="query" type="search" placeholder="搜索名称、看点或地区" aria-label="搜索产品">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="persistent" aria-pressed="false">常驻代理</button>
+        <button type="button" data-filter="task" aria-pressed="false">任务交付</button>
+        <button type="button" data-filter="surface" aria-pressed="false">浏览器与设备</button>
+        <button type="button" data-filter="self" aria-pressed="false">自托管</button>
+      </div>
+      <div class="count" id="resultCount" role="status" aria-live="polite">显示 31 / 31 个</div>
+      <div class="tablewrap"><table class="catalog">
+        <thead><tr><th scope="col">产品 / 项目</th><th scope="col">主要形态</th><th scope="col">值得研究的点</th><th scope="col">状态 / 依据</th></tr></thead>
+        <tbody id="products">
+          <tr data-category="persistent"><td>OpenAI Dots</td><td>常驻代理</td><td>独立云端电脑、插件、长期任务</td><td><span class="pill preview">逐步推出</span> <a href="https://openai.com/index/introducing-dots/">官方</a></td></tr>
+          <tr data-category="persistent"><td>Gemini Spark</td><td>常驻代理</td><td>Google 生态、后台任务与主动简报</td><td><span class="pill preview">分地区</span> <a href="https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/">官方</a></td></tr>
+          <tr data-category="persistent"><td>Meta Muse</td><td>常驻代理</td><td>WhatsApp 入口、个人云电脑、目标跟进</td><td><span class="pill preview">地区推出</span> <a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent">官方</a></td></tr>
+          <tr data-category="persistent"><td>Claude Duet</td><td>常驻代理</td><td>主动工作、单一持续对话、应用连接</td><td><span class="pill preview">研究预览</span> <a href="https://claude.com/resources/articles/claude-duet">官方</a></td></tr>
+          <tr data-category="persistent"><td>Genspark Claw</td><td>常驻代理</td><td>云端或本机运行、消息入口、跨会话记忆</td><td><span class="pill">已发布</span> <a href="https://www.genspark.ai/helpcenter/genspark-claw">官方</a></td></tr>
+          <tr data-category="persistent"><td>Kimi Claw</td><td>常驻代理</td><td>托管 OpenClaw 与后台持续任务</td><td><span class="pill">公测</span> <a href="https://www.kimi.com/help/agent/agent-overview">官方</a></td></tr>
+          <tr data-category="persistent"><td>Poke</td><td>常驻代理</td><td>短信与聊天应用内处理邮件、日历和提醒</td><td><span class="pill">已发布</span> <a href="https://poke.com/docs">官方</a></td></tr>
+          <tr data-category="persistent"><td>Instinct</td><td>常驻代理</td><td>短信与电话优先的个人委托</td><td><span class="pill preview">邀请制</span> <a href="https://rywalker.com/research/instinct">专题索引</a></td></tr>
+          <tr data-category="task"><td>ChatGPT Work</td><td>任务交付</td><td>跨应用与文件的长任务、文档产物</td><td><span class="pill">已发布</span> <a href="https://openai.com/index/chatgpt-for-your-most-ambitious-work/">官方</a></td></tr>
+          <tr data-category="task"><td>Claude Cowork</td><td>任务交付</td><td>知识工作、文件与连接应用</td><td><span class="pill">已发布</span> <a href="https://www.anthropic.com/research/how-we-contain-claude">官方</a></td></tr>
+          <tr data-category="task"><td>Manus Agent</td><td>任务交付</td><td>云端多步规划、网站与幻灯片交付</td><td><span class="pill">已发布</span> <a href="https://help.manus.im/en/articles/17768086-what-are-the-differences-between-chat-mode-and-agent-mode">官方</a></td></tr>
+          <tr data-category="task"><td>Genspark Super Agent</td><td>任务交付</td><td>项目云电脑、技能和文件产物</td><td><span class="pill">已发布</span> <a href="https://www.genspark.ai/helpcenter/super-agent">官方</a></td></tr>
+          <tr data-category="task"><td>Kimi Agent</td><td>任务交付</td><td>中文研究、办公文件与网页构建</td><td><span class="pill">已发布</span> <a href="https://www.kimi.com/help/agent/agent-overview">官方</a></td></tr>
+          <tr data-category="task"><td>Kimi Work</td><td>任务交付</td><td>桌面本地文件与长任务</td><td><span class="pill preview">Beta</span> <a href="https://www.kimi.com/en/help/kimi-work/overview">官方</a></td></tr>
+          <tr data-category="task"><td>扣子 3.0</td><td>任务交付</td><td>可定制 Agent、项目空间与日程</td><td><span class="pill">已发布</span> <a href="https://docs.coze.cn/cozespace_coze_app_faq">官方</a></td></tr>
+          <tr data-category="task"><td>MiniMax Agent</td><td>任务交付</td><td>网页端云任务、资料整理</td><td><span class="pill">已发布</span> <a href="https://agent.minimax.io/download">官方</a></td></tr>
+          <tr data-category="task"><td>Lindy</td><td>任务交付</td><td>邮件、日历与会议流程</td><td><span class="pill">已发布</span> <a href="https://rywalker.com/research/personal-agents-platforms">专题索引</a></td></tr>
+          <tr data-category="task"><td>HappyCapy</td><td>任务交付</td><td>个人云电脑、文件和周期任务</td><td><span class="pill">已发布</span> <a href="https://rywalker.com/research/personal-agents-platforms">专题索引</a></td></tr>
+          <tr data-category="surface"><td>Perplexity Comet</td><td>浏览器与设备</td><td>跨标签网页任务与浏览中接管</td><td><span class="pill">已发布</span> <a href="https://www.perplexity.ai/en-GB/hub/blog/the-new-comet-assistant">官方</a></td></tr>
+          <tr data-category="surface"><td>Claude in Chrome</td><td>浏览器与设备</td><td>在浏览器中导航、填表和执行</td><td><span class="pill">已发布</span> <a href="https://www.anthropic.com/research/prompt-injection-defenses">官方</a></td></tr>
+          <tr data-category="surface"><td>Perplexity Personal Computer</td><td>浏览器与设备</td><td>本机文件、连接应用与后台工作</td><td><span class="pill">已发布</span> <a href="https://www.perplexity.ai/en-GB/hub/blog/category/news?page=3">官方动态</a></td></tr>
+          <tr data-category="surface"><td>Alexa+</td><td>浏览器与设备</td><td>语音、家居、预约和购物</td><td><span class="pill">分地区</span> <a href="https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence">官方</a></td></tr>
+          <tr data-category="surface"><td>豆包手机助手</td><td>浏览器与设备</td><td>手机操作入口与端侧权限</td><td><span class="pill preview">预览</span> <a href="https://dealroom.co/charts/personal-ai-agent-startups">市场地图</a></td></tr>
+          <tr data-category="surface"><td>AutoGLM</td><td>浏览器与设备</td><td>手机任务执行与视觉操作</td><td><span class="pill preview">需复核</span> <a href="https://aiagentindex.mit.edu/">研究索引</a></td></tr>
+          <tr data-category="self"><td>OpenClaw</td><td>自托管</td><td>多消息渠道、工具和持久上下文</td><td><span class="pill">开源</span> <a href="https://docs.openclaw.ai/">官方</a></td></tr>
+          <tr data-category="self"><td>Hermes Agent</td><td>自托管</td><td>技能、记忆、定时任务和渠道</td><td><span class="pill">开源</span> <a href="https://rywalker.com/research/personal-agents-platforms">专题索引</a></td></tr>
+          <tr data-category="self"><td>Letta</td><td>自托管</td><td>长期记忆与可持久运行的 Agent</td><td><span class="pill">可部署</span> <a href="https://rywalker.com/research/personal-agents-platforms">专题索引</a></td></tr>
+          <tr data-category="self"><td>AstrBot</td><td>自托管</td><td>中文消息平台接入与插件</td><td><span class="pill">开源</span> <a href="https://rywalker.com/research/personal-agents-platforms">专题索引</a></td></tr>
+          <tr data-category="self"><td>NanoBot</td><td>自托管</td><td>轻量网关、日程与工具</td><td><span class="pill">开源</span> <a href="https://rywalker.com/research/personal-agents-platforms">专题索引</a></td></tr>
+          <tr data-category="self"><td>ZeroClaw</td><td>自托管</td><td>轻量运行时、审批与隔离选项</td><td><span class="pill">开源</span> <a href="https://rywalker.com/research/personal-agents-platforms">专题索引</a></td></tr>
+          <tr data-category="self"><td>NanoClaw</td><td>自托管</td><td>容器内运行与工作区分隔</td><td><span class="pill">开源</span> <a href="https://rywalker.com/research/personal-agents-platforms">专题索引</a></td></tr>
+        </tbody>
+      </table></div>
+      <p class="note" style="margin-top:14px">未纳入核心表的相邻对象包括：纯代码 Agent、Agent SDK/编排框架、AI 陪伴聊天、会议转写工具，以及尚未核实能自主执行动作的硬件。<a href="https://dealroom.co/api/marketmap-render?slug=ai-personal-executive-assistants">Dealroom 完整市场地图</a>可继续扩展这些方向。</p>
+    </section>
+
+    <section id="business">
+      <h2>商业模式与未解的问题</h2>
+      <p>目前可观察到四种收费路径。它们说明厂商如何收费，不说明用户已经愿意长期付费；不同产品的调用量、执行时长和外部服务成本也不具可比性。</p>
+      <div class="tablewrap criteria"><table><thead><tr><th>模式</th><th>公开例子与研究问题</th></tr></thead><tbody>
+        <tr><td>订阅内含额度</td><td><a href="https://openai.com/index/introducing-dots/">Dots</a>、<a href="https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us">Alexa+</a>与既有套餐绑定。要测用户是否把 Agent 当成独立付费理由，还是仅当套餐附赠。</td></tr>
+        <tr><td>任务积分 / 用量</td><td><a href="https://help.manus.im/en/articles/17768086-what-are-the-differences-between-chat-mode-and-agent-mode">Manus Agent</a>按任务消耗积分。要测用户是否理解完成一次任务的实际成本。</td></tr>
+        <tr><td>自托管 + 模型及运行成本</td><td><a href="https://docs.openclaw.ai/">OpenClaw</a>开放运行时，用户仍需承担模型、服务器和维护。软件开源不等于任务免费。</td></tr>
+        <tr><td>交易与商家侧收入</td><td><a href="https://finance.sina.com.cn/stock/stockzmt/2026-11-04/doc-inixpmfh1799413.shtml">中金研报摘要</a>讨论交易抽佣及广告空间；属于未来情景推演，个人产品立项不能直接当作可获得收入。</td></tr>
+      </tbody></table></div>
+      <p style="margin-top:19px">对用户更关键的是<strong>可接受结果的总成本</strong>：订阅或积分、等待时间、人工接管、错误带来的返工，以及授权数据的顾虑。下一轮同任务测试应把这些成本一起记录。</p>
+    </section>
+
+    <section id="decision">
+      <h2>对个人开发的立项含义</h2>
+      <p>平台产品已经覆盖通用研究、办公产物、消息入口与跨应用执行。一个面向「周围人」的产品若也主张「什么都能做」，既难解释为什么要迁移，也难在可控投入下验证质量。更可行的研究顺序是：先明确一群人和一个高频任务，再用现有产品做同任务对照，最后判断是否有值得做的剩余步骤。</p>
+      <div class="tablewrap criteria"><table><thead><tr><th>要验证的事</th><th>证据与决策门槛</th></tr></thead><tbody>
+        <tr><td>任务是否反复发生</td><td>访谈同一类用户 5–8 人，要求回忆最近两周具体案例；记录频率、耗时、漏项与现有替代方法。</td></tr>
+        <tr><td>现有产品是否完成得好</td><td>用同一真实任务测试 3–5 个相关产品，记录成功率、总用时、接管次数、错误和完成后的人工收尾。</td></tr>
+        <tr><td>小产品是否值得做</td><td>只有当任务反复出现、竞品缺口可复现、原型能明显减少人工收尾时，才收敛到一份单场景 PRD。</td></tr>
+      </tbody></table></div>
+      <p class="note" style="margin-top:15px">这些是后续验证设计，不是已经取得的用户样本或实验结果。尤其要测「每个被用户接受的完成结果的成本」，而不只测模型响应速度。</p>
+    </section>
+
+    <section id="reading">
+      <h2>值得读的文章与博客</h2>
+      <p>按「行业地图 → 产品决策 → 技术实现与评估」排序。每条说明它解决什么问题，以及阅读时要注意的边界。</p>
+      <div class="sources">
+        <div class="source"><small>中文行业观点</small><strong><a href="https://finance.sina.com.cn/stock/stockzmt/2026-11-04/doc-inixpmfh1799413.shtml">中金点睛｜Personal Agent：消费级 AI 的破晓时分</a></strong><p>看中国消费场景、入口和订阅、交易、广告三种商业化假设；此链接为研报摘要转载，远期市场规模属于预测，不是当前收入。</p></div>
+        <div class="source"><small>行业地图</small><strong><a href="https://dealroom.co/charts/personal-ai-agent-startups">Dealroom｜Personal AI agents are back</a></strong><p>看产业分组、时间线和资金流向；其 120 家地图包含相邻品类，融资额不能代表用户价值。</p></div>
+        <div class="source"><small>产品比较</small><strong><a href="https://rywalker.com/research/personal-agents-platforms">Ry Walker｜Personal Agents Platforms</a></strong><p>45 个平台的执行位置、权限、记忆、恢复和成本比较；适合建立竞品筛选表，未运行统一基准测试。</p></div>
+        <div class="source"><small>研究索引</small><strong><a href="https://aiagentindex.mit.edu/">MIT｜2025 AI Agent Index</a></strong><p>有明确纳入标准的 30 个已部署 Agent 数据库；覆盖面更广，部分是企业与开发者产品，年份也早于本报告。</p></div>
+        <div class="source"><small>构建方法</small><strong><a href="https://www.anthropic.com/research/building-effective-agents">Anthropic｜Building effective agents</a></strong><p>区分固定工作流和自主 Agent，解释何时增加复杂度；2024 年文章，具体工具生态已变化。</p></div>
+        <div class="source"><small>构建方法</small><strong><a href="https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/">OpenAI｜A practical guide to building agents</a></strong><p>从任务选择、工具、约束到落地的实务指南；偏技术实施，需与真实用户任务结合。</p></div>
+        <div class="source"><small>评估研究</small><strong><a href="https://arxiv.org/abs/2407.01502">Kapoor 等｜AI Agents That Matter</a></strong><p>提醒比较 Agent 时同时看成功率与成本、避免排行榜错觉；适合设计同任务竞品测试。</p></div>
+        <div class="source"><small>产品风险</small><strong><a href="https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/">Simon Willison｜The lethal trifecta for AI agents</a></strong><p>解释私人数据、外部不可信内容和对外通信同时存在时的提示注入风险；用于设计权限与人工确认点。</p></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell">Personal Agent 行业研究 · 2026-12-01 · 桌面研究。产品资料链接用于追溯公开说法；除特别说明外，未进行账号内实测。此文可直接在浏览器打开。</div></footer>
+  <script>
+    const rows = Array.from(document.querySelectorAll('#products tr'));
+    const query = document.getElementById('query');
+    const count = document.getElementById('resultCount');
+    const filters = Array.from(document.querySelectorAll('[data-filter]'));
+    let active = 'all';
+    function update() {
+      const term = query.value.trim().toLocaleLowerCase();
+      let shown = 0;
+      rows.forEach(row => {
+        const match = (active === 'all' || row.dataset.category === active) && row.textContent.toLocaleLowerCase().includes(term);
+        row.hidden = !match;
+        if (match) shown++;
+      });
+      count.textContent = `显示 ${shown} / ${rows.length} 个`;
+    }
+    query.addEventListener('input', update);
+    filters.forEach(button => button.addEventListener('click', () => {
+      active = button.dataset.filter;
+      filters.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      update();
+    }));
+    update();
+  </script>
+</body>
+</html>
