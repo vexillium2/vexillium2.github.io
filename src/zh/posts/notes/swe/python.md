@@ -421,12 +421,32 @@ from ... import module_b
 
 ### time/datetime时间
 
-Datetime
+**time** 是标准库的时间模块，负责时间戳与计时：`time.time()` 返回当前 Unix 时间戳（秒），`time.perf_counter()` 是单调时钟、用于精确计时，`time.sleep(1)` 让当前线程暂停 1 秒（注意它会阻塞，协程里要换成 `asyncio.sleep`）。官方文档：https://docs.python.org/3/library/time.html
 
-```Python
-*from* datetime *import* datetime
+```python
+import time
+start = time.perf_counter()
+time.sleep(0.5)
+elapsed = time.perf_counter() - start   # 约 0.5 秒
+```
+
+**datetime** 处理日期时间的表示与运算，官方文档：https://docs.python.org/3/library/datetime.html
+
+```python
+from datetime import datetime
 current_datetime = datetime.now()
-   formatted_time = current_datetime.strftime('%Y-%m-%d %H:%M:%S')
+formatted_time = current_datetime.strftime('%Y-%m-%d %H:%M:%S')
+```
+
+### math数学函数
+
+**math** 是标准库的数学模块，提供常用数学函数与常量：`math.sqrt`/`math.floor`/`math.ceil`、三角函数、对数，以及 `math.pi`/`math.e` 等常量；比较浮点数是否相等用 `math.isclose`（不要用 `==`，浮点有精度误差）。官方文档：https://docs.python.org/3/library/math.html
+
+```python
+import math
+math.sqrt(16)        # 4.0
+math.floor(3.7)      # 3
+math.isclose(0.1 + 0.2, 0.3)   # True
 ```
 
 ### re正则表达式
@@ -591,7 +611,55 @@ inventory: list[str] = field(default_factory=list)
 
 ### numpy、pandas、sci\-kit
 
+**numpy** 是数值计算的基础库，核心是 `ndarray` 多维数组与向量化运算——把循环交给 C 实现的高性能批量计算，避免显式 Python 循环；还提供广播、切片、线性代数（`numpy.linalg`）。官方文档：https://numpy.org/
 
+```python
+import numpy as np
+a = np.array([1, 2, 3])
+a * 2                    # array([2, 4, 6])，逐元素运算
+np.arange(6).reshape(2, 3)   # 2x3 矩阵
+```
+
+**pandas** 是数据分析库，核心是 `DataFrame`（二维表）与 `Series`（一维列），负责读写 CSV/Excel、清洗缺失值、筛选、分组聚合（`groupby`）、表连接（`merge`）。官方文档：https://pandas.pydata.org/
+
+```python
+import pandas as pd
+df = pd.read_csv('data.csv')
+df.groupby('category')['value'].mean()   # 按类别求均值
+df.merge(other, on='id', how='left')     # 表连接
+```
+
+**scikit-learn**（`sklearn`）是机器学习库，提供分类/回归/聚类等算法与统一的 fit/predict 接口。官方文档：https://scikit-learn.org/
+
+### matplotlib绘图
+
+**matplotlib** 是绘图库，`pyplot` 提供 MATLAB 风格接口，画折线图、散点图、柱状图、直方图等，常与 numpy/pandas 配合做可视化。官方文档：https://matplotlib.org/
+
+```python
+import matplotlib.pyplot as plt
+plt.plot([1, 2, 3], [1, 4, 9])
+plt.show()
+```
+
+### nltk自然语言处理
+
+**nltk** 是自然语言处理工具库，提供分词、词性标注、停用词、词干提取/词形还原与语料库；首次使用需先下载数据（如 `nltk.download('punkt')`）。官方文档：https://www.nltk.org/
+
+```python
+import nltk
+nltk.download('punkt')
+nltk.word_tokenize('hello world')   # ['hello', 'world']
+```
+
+### tqdm进度条
+
+**tqdm** 是进度条库，给可迭代对象包一层即可在循环中显示进度、速率与剩余时间，也支持嵌套循环与 pandas 集成（`tqdm.pandas()`）。官方文档：https://tqdm.github.io/
+
+```python
+from tqdm import tqdm
+for x in tqdm(range(100)):
+    pass   # 终端实时显示进度条
+```
 
 ### Pytorch
 
