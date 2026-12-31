@@ -57,6 +57,12 @@ description: 只管 Why & What：Personal AI Workbench 的痛点、第一性原�
 | **S3 · 按需转写精读** | 决定深挖某条长视频或图文干货 | 快速拿到可读、可跳看、可复制的全文 | 一键得到「简略介绍 → 直链时间轴 → 完整字幕/还原后 OCR」 |
 | **S4 · 与 Agent 协作产出** | 写博客、做对比分析、整理专题资料 | 把选中的归档与个人批注一次交给外部 Agent | 一键套用提示词模板带入本地相对路径，区分原作者观点与个人判断 |
 
+### 端到端业务流程图（V1.2.0）
+
+![Personal AI Workbench 端到端业务流程图](./assets/prd-business-flow.png)
+
+> 可编辑源文件：[prd-business-flow.drawio](./assets/prd-business-flow.drawio)（可用 `app.diagrams.net` 或 VS Code Draw.io 插件打开修改）。
+
 ---
 
 ## 四、产品范围（做什么 vs 坚决不做什么）

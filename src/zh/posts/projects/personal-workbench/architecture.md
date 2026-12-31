@@ -49,17 +49,9 @@ description: 从 AI PM 权衡视角映射 Harness 9 要素：为什么用纯文�
 ### 权衡 3：四层混合采集架构（应对真实平台差异）
 没有任何单一抓取方案能通吃所有平台，因此按稳定性与成本排优先级：
 
-```mermaid
-flowchart TD
-  Start["采集需求"] --> T0{"提供标准 RSS / Atom？"}
-  T0 -->|是| A3["层 1 · 原生订阅直拉（零风控）<br/>如量子位、Karpathy 双博客"]
-  T0 -->|否| T1{"有稳定 CLI / 接口？"}
-  T1 -->|是| A1["层 2 · 官方/CLI 直连<br/>如 B站稍后再看、单视频元数据"]
-  A1 -->|遇 412 风控| A2
-  T1 -->|否| A2["层 3 · 受控真实浏览器<br/>如机器之心同源接口、小红书、钉钉导出"]
-  A2 -->|遇验证码 / 未登录| HITL["人工接管<br/>前台窗口完成后原地续跑"]
-  A2 -->|静态/无入口| A4["层 4 · 本地目录直读 / 手动剪藏<br/>如知识库零拷贝挂载、微信粘贴兜底"]
-```
+![四层混合采集架构决策流](./assets/hybrid-ingestion-architecture.png)
+
+> 可编辑源文件：[hybrid-ingestion-architecture.drawio](./assets/hybrid-ingestion-architecture.drawio)（可用 `app.diagrams.net` 或 VS Code Draw.io 插件打开修改）。
 
 - **真实落地分布**：量子位与 Karpathy 双博客走标准 RSS/Atom 秒级直拉；`bili watch-later` 走 CLI 一次同步数百条，遇到 B 站 **412 风控**自动切换受控浏览器；机器之心（官方 `/rss` 已改为付费数据服务引导页）、小红书及钉钉多文档知识库（已导出 66 篇）均走受控浏览器复用登录态；微信等暂缓平台保持手动粘贴兜底，不碰风险较高的本地密钥破解。
 

@@ -1,0 +1,92 @@
+<mxfile host="app.diagrams.net" modified="2026-12-31T06:00:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="core-pipeline" name="核心生产力链路">
+    <mxGraphModel dx="1100" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1060" pageHeight="468" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Outer clean white canvas frame -->
+        <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1060" height="468" as="geometry" />
+        </mxCell>
+
+        <!-- Title & subtitle -->
+        <mxCell id="title" value="&lt;b style=&quot;font-size:18px;color:#0F172A;&quot;&gt;Personal AI Workbench · 核心生产力链路&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="980" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="&lt;span style=&quot;font-size:12px;color:#64748B;&quot;&gt;从轻收集元数据到 Agent 协作思考的纯本地闭环 · 确定性加工与推理判断分层解耦&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="40" y="45" width="980" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Phase 1 container -->
+        <mxCell id="phase1" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="82" width="980" height="142" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1_label" value="&lt;b style=&quot;font-size:11px;color:#1B4980;letter-spacing:0.5px;&quot;&gt;01  轻输入与分层加工&lt;/b&gt;" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="444" y="94" width="172" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Phase 2 container -->
+        <mxCell id="phase2" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="278" width="980" height="142" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2_label" value="&lt;b style=&quot;font-size:11px;color:#1B4980;letter-spacing:0.5px;&quot;&gt;02  阅读批注与 Agent 协作产出&lt;/b&gt;" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="424" y="290" width="212" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Row 1 Cards: A -> B -> C -->
+        <mxCell id="nodeA" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#64748B;font-weight:600;&quot;&gt;STEP 01&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:14px;color:#0F172A;&quot;&gt;轻收集&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:12px;color:#475569;&quot;&gt;只收元数据（零负债）&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="72" y="130" width="268" height="76" as="geometry" />
+        </mxCell>
+
+        <mxCell id="nodeB" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#64748B;font-weight:600;&quot;&gt;STEP 02&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:14px;color:#0F172A;&quot;&gt;正交收纳&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:12px;color:#475569;&quot;&gt;书架（用途）× 标签（题材/状态）&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="396" y="130" width="268" height="76" as="geometry" />
+        </mxCell>
+
+        <mxCell id="nodeC" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#64748B;font-weight:600;&quot;&gt;STEP 03&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:14px;color:#0F172A;&quot;&gt;按需分级加工&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:12px;color:#475569;&quot;&gt;字幕 / OCR / 语音转写&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1B4980;strokeWidth=1.6;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="130" width="268" height="76" as="geometry" />
+        </mxCell>
+
+        <!-- Row 2 Cards: D -> E -> F -->
+        <mxCell id="nodeD" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#64748B;font-weight:600;&quot;&gt;STEP 04&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:14px;color:#0F172A;&quot;&gt;个人阅读与批注&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:12px;color:#475569;&quot;&gt;纯文本归档 + 只读读后感&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="72" y="326" width="268" height="76" as="geometry" />
+        </mxCell>
+
+        <mxCell id="nodeE" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#B45309;font-weight:600;&quot;&gt;STEP 05 · 外部协作&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:14px;color:#92400E;&quot;&gt;Agent 协作思考&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:12px;color:#78350F;&quot;&gt;提示词模板 + SKILL 契约&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;strokeWidth=1.6;dashed=1;dashPattern=6 3;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="396" y="326" width="268" height="76" as="geometry" />
+        </mxCell>
+
+        <mxCell id="nodeF" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#BFDBFE;font-weight:600;&quot;&gt;STEP 06 · 最终产出&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:14px;color:#FFFFFF;&quot;&gt;真实资产产出&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:12px;color:#E2E8F0;&quot;&gt;深度博客 / 行业调研 / 结构化题库&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#1B4980;strokeColor=#13355E;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="326" width="268" height="76" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="eAB" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1B4980;strokeWidth=1.8;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="nodeA" target="nodeB">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eBC" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1B4980;strokeWidth=1.8;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="nodeB" target="nodeC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCD" value="&lt;span style=&quot;font-size:11px;color:#1B4980;font-weight:600;&quot;&gt;&amp;nbsp;&amp;nbsp;本地 JSON + Markdown 落盘&amp;nbsp;&amp;nbsp;&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1B4980;strokeWidth=1.8;endArrow=block;endFill=1;labelBackgroundColor=#FFFFFF;labelBorderColor=#CBD5E1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" edge="1" parent="1" source="nodeC" target="nodeD">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="854" y="251" />
+              <mxPoint x="206" y="251" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eDE" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#D97706;strokeWidth=1.8;dashed=1;dashPattern=6 3;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="nodeD" target="nodeE">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eEF" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1B4980;strokeWidth=1.8;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="nodeE" target="nodeF">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Footer legend -->
+        <mxCell id="legend" value="&lt;span style=&quot;font-size:11px;color:#64748B;&quot;&gt;&lt;span style=&quot;color:#1B4980;&quot;&gt;●&lt;/span&gt; 主流程（确定性本地规则）&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#D97706;font-weight:700;&quot;&gt;---&lt;/span&gt; 外部 Agent 协作（按需调用，不锁模型）&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#1B4980;&quot;&gt;■&lt;/span&gt; 可复用输出资产&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="40" y="432" width="980" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -20,14 +20,9 @@ description: 从「只存不看」和「信息孤岛」出发，用第一性原�
 
 ## 一、核心生产力链路
 
-```mermaid
-flowchart LR
-  A["轻收集<br/>只收元数据（零负债）"] --> B["正交收纳<br/>书架(用途) × 标签(题材/状态)"]
-  B --> C["按需分级加工<br/>字幕 / OCR / 语音转写"]
-  C --> D["个人阅读与批注<br/>纯文本归档 + 只读读后感"]
-  D --> E["Agent 协作思考<br/>提示词模板 + SKILL 契约"]
-  E --> F["真实资产产出<br/>深度博客 / 行业调研 / 结构化题库"]
-```
+![Personal AI Workbench 核心生产力链路](./assets/core-pipeline.png)
+
+> 可编辑源文件：[core-pipeline.drawio](./assets/core-pipeline.drawio)（可用 `app.diagrams.net` 或 VS Code Draw.io 插件打开修改）。
 
 核心设计哲学只有三句话：
 1. **输入极轻**：日常同步只收标题、作者、时长与原链接，不自动爬全文，避免制造新的阅读负债。

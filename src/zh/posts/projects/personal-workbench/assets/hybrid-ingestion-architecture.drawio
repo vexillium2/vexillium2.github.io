@@ -1,0 +1,117 @@
+<mxfile host="app.diagrams.net" modified="2026-12-31T12:10:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="hybrid-ingestion" name="四层混合采集架构">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="920" pageHeight="644" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Outer clean white canvas -->
+        <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="920" height="644" as="geometry" />
+        </mxCell>
+
+        <!-- Title & subtitle -->
+        <mxCell id="title" value="&lt;b style=&quot;font-size:18px;color:#0F172A;&quot;&gt;四层混合采集架构 · 平台路由决策流&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="840" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="&lt;span style=&quot;font-size:12px;color:#64748B;&quot;&gt;按稳定性、风控成本与维护复杂度由高到低降级路由 · 每一层均可独立替换与人工介入&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="40" y="45" width="840" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Subtle left/right backdrop zones -->
+        <mxCell id="zone_left" value="" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#E2E8F0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="32" y="76" width="356" height="518" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_right" value="" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#E2E8F0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="468" y="76" width="420" height="518" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_left_lbl" value="&lt;b style=&quot;font-size:11px;color:#475569;&quot;&gt;采集条件判断&lt;/b&gt;" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="150" y="88" width="120" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_right_lbl" value="&lt;b style=&quot;font-size:11px;color:#1B4980;&quot;&gt;执行层级与人工兜底&lt;/b&gt;" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="602" y="88" width="152" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- Start Capsule -->
+        <mxCell id="start" value="&lt;b style=&quot;font-size:13px;color:#FFFFFF;&quot;&gt;采集需求&lt;/b&gt;" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#1B4980;strokeColor=#13355E;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="130" y="120" width="160" height="36" as="geometry" />
+        </mxCell>
+
+        <!-- Decision T0 -->
+        <mxCell id="t0" value="&lt;b style=&quot;font-size:12px;color:#0F172A;&quot;&gt;提供标准&lt;br/&gt;RSS / Atom？&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1B4980;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="106" y="178" width="208" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- Decision T1 -->
+        <mxCell id="t1" value="&lt;b style=&quot;font-size:12px;color:#0F172A;&quot;&gt;有稳定&lt;br/&gt;CLI / 接口？&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1B4980;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="106" y="294" width="208" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- Layer 3 (A2) -->
+        <mxCell id="a2" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#1B4980;font-weight:700;&quot;&gt;LAYER 03 · 登录后复用态&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:13.5px;color:#0F172A;&quot;&gt;受控真实浏览器&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11.5px;color:#475569;&quot;&gt;机器之心同源接口 · 小红书 · 钉钉导出&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1B4980;strokeWidth=1.6;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="52" y="422" width="316" height="76" as="geometry" />
+        </mxCell>
+
+        <!-- Layer 1 (A3) -->
+        <mxCell id="a3" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#64748B;font-weight:700;&quot;&gt;LAYER 01 · 零风控直拉&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:13.5px;color:#0F172A;&quot;&gt;原生订阅直拉（RSS / Atom）&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11.5px;color:#475569;&quot;&gt;如量子位、Karpathy 双博客&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;spacingLeft=12;spacingRight=12;" vertex="1" parent="1">
+          <mxGeometry x="492" y="177" width="372" height="74" as="geometry" />
+        </mxCell>
+
+        <!-- Layer 2 (A1) -->
+        <mxCell id="a1" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#64748B;font-weight:700;&quot;&gt;LAYER 02 · 高速同步&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:13.5px;color:#0F172A;&quot;&gt;官方 / CLI 直连&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11.5px;color:#475569;&quot;&gt;如 B 站稍后再看、单视频元数据&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;spacingLeft=12;spacingRight=12;" vertex="1" parent="1">
+          <mxGeometry x="492" y="293" width="372" height="74" as="geometry" />
+        </mxCell>
+
+        <!-- HITL -->
+        <mxCell id="hitl" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#B45309;font-weight:700;&quot;&gt;SAFETY FALLBACK · HITL&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:13.5px;color:#92400E;&quot;&gt;人工接管（拒绝硬闯风控）&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11.5px;color:#78350F;&quot;&gt;前台窗口完成登录 / 验证码后原地续跑&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;strokeWidth=1.6;dashed=1;dashPattern=6 3;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;spacingLeft=12;spacingRight=12;" vertex="1" parent="1">
+          <mxGeometry x="492" y="422" width="372" height="76" as="geometry" />
+        </mxCell>
+
+        <!-- Layer 4 (A4) -->
+        <mxCell id="a4" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#64748B;font-weight:700;&quot;&gt;LAYER 04 · 零依赖兜底&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:13.5px;color:#0F172A;&quot;&gt;本地目录直读 / 手动剪藏&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11.5px;color:#475569;&quot;&gt;如知识库零拷贝挂载、微信粘贴兜底&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;spacingLeft=12;spacingRight=12;" vertex="1" parent="1">
+          <mxGeometry x="492" y="512" width="372" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e_start_t0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1B4980;strokeWidth=1.6;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="start" target="t0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_t0_yes" value="&lt;span style=&quot;font-size:11px;color:#1B4980;font-weight:600;&quot;&gt;&amp;nbsp;是&amp;nbsp;&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1B4980;strokeWidth=1.6;endArrow=block;endFill=1;labelBackgroundColor=#FFFFFF;labelBorderColor=#CBD5E1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" edge="1" parent="1" source="t0" target="a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_t0_no" value="&lt;span style=&quot;font-size:11px;color:#475569;font-weight:600;&quot;&gt;&amp;nbsp;否&amp;nbsp;&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=1.6;endArrow=block;endFill=1;labelBackgroundColor=#F8FAFC;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" edge="1" parent="1" source="t0" target="t1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_t1_yes" value="&lt;span style=&quot;font-size:11px;color:#1B4980;font-weight:600;&quot;&gt;&amp;nbsp;是&amp;nbsp;&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1B4980;strokeWidth=1.6;endArrow=block;endFill=1;labelBackgroundColor=#FFFFFF;labelBorderColor=#CBD5E1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" edge="1" parent="1" source="t1" target="a1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_t1_no" value="&lt;span style=&quot;font-size:11px;color:#475569;font-weight:600;&quot;&gt;&amp;nbsp;否&amp;nbsp;&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=1.6;endArrow=block;endFill=1;labelBackgroundColor=#F8FAFC;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" edge="1" parent="1" source="t1" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_a1_a2" value="&lt;span style=&quot;font-size:11px;color:#B45309;font-weight:600;&quot;&gt;&amp;nbsp;遇 412 风控自动降级&amp;nbsp;&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#D97706;strokeWidth=1.6;dashed=1;dashPattern=6 3;endArrow=block;endFill=1;labelBackgroundColor=#FFFBEB;labelBorderColor=#FCD34D;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.78;entryY=0;entryDx=0;entryDy=0;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" edge="1" parent="1" source="a1" target="a2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="678" y="395" />
+              <mxPoint x="298" y="395" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_a2_hitl" value="&lt;span style=&quot;font-size:10.5px;color:#B45309;font-weight:600;&quot;&gt;&amp;nbsp;验证码 / 未登录&amp;nbsp;&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#D97706;strokeWidth=1.6;dashed=1;dashPattern=6 3;endArrow=block;endFill=1;labelBackgroundColor=#FFFFFF;labelBorderColor=#FCD34D;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" edge="1" parent="1" source="a2" target="hitl">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_a2_a4" value="&lt;span style=&quot;font-size:11px;color:#475569;font-weight:600;&quot;&gt;&amp;nbsp;静态 / 无入口&amp;nbsp;&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=1.6;endArrow=block;endFill=1;labelBackgroundColor=#FFFFFF;labelBorderColor=#CBD5E1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" edge="1" parent="1" source="a2" target="a4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="547" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Footer legend -->
+        <mxCell id="legend" value="&lt;span style=&quot;font-size:11px;color:#64748B;&quot;&gt;&lt;span style=&quot;color:#1B4980;&quot;&gt;●&lt;/span&gt; 标准决策 / 主采集路径&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#D97706;font-weight:700;&quot;&gt;---&lt;/span&gt; 风控降级 / 人工接管（HITL）&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#64748B;&quot;&gt;●&lt;/span&gt; 兜底静态直读路径&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="32" y="608" width="856" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

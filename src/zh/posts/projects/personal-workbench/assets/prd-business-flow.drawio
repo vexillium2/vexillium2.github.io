@@ -1,0 +1,122 @@
+<mxfile host="app.diagrams.net" modified="2026-12-31T12:12:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="prd-business-flow" name="端到端业务流程图">
+    <mxGraphModel dx="1160" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="540" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Outer clean white canvas -->
+        <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1120" height="540" as="geometry" />
+        </mxCell>
+
+        <!-- Title & subtitle -->
+        <mxCell id="title" value="&lt;b style=&quot;font-size:18px;color:#0F172A;&quot;&gt;Personal AI Workbench · 端到端业务流程图（V1.2.0）&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1040" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="&lt;span style=&quot;font-size:12px;color:#64748B;&quot;&gt;轻输入元数据 → 正交收纳与主题源隔离 → 按需 Tier 1 / Tier 2 加工 → 阅读批注与外部 Agent 协作产出&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="40" y="45" width="1040" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Column 1: 轻采集与主题源 -->
+        <mxCell id="col1" value="" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="84" width="236" height="404" as="geometry" />
+        </mxCell>
+        <mxCell id="col1_hdr" value="&lt;b style=&quot;font-size:11.5px;color:#1B4980;&quot;&gt;01 · 多源轻采集与主题源&lt;/b&gt;" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="56" y="96" width="204" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c1_1" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;B 站稍后再看&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;bili CLI · 非破坏同步&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.4;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="56" y="138" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c1_2" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;小红书赞过 / 搜索&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;ego-browser 复用登录态&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.4;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="56" y="220" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c1_3" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;主题源三类入口 (V1.2)&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;RSS 新闻 / 博主 / 本地知识库&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1B4980;strokeWidth=1.4;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="56" y="302" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c1_4" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;手动贴链接 / 剪藏&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;纯文本兜底 · 不碰私钥&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.3;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="56" y="384" width="204" height="68" as="geometry" />
+        </mxCell>
+
+        <!-- Column 2: 分层存储与正交收纳 -->
+        <mxCell id="col2" value="" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="308" y="84" width="236" height="404" as="geometry" />
+        </mxCell>
+        <mxCell id="col2_hdr" value="&lt;b style=&quot;font-size:11.5px;color:#1B4980;&quot;&gt;02 · 分层存储与正交收纳&lt;/b&gt;" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="324" y="96" width="204" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_1" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;主题源缓存 channels/&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;新闻 7 天滚动 · 点收藏入主库&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1B4980;strokeWidth=1.4;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="324" y="138" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_2" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;主收藏索引 index.json&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;仅存元数据 · 原子写入校验&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="324" y="220" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_3" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;自定义书架 folder&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;单归属 · 按用途拖拽分类&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.4;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="324" y="302" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_4" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;多值标签 tags + 状态&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;题材检索 · 未看 / 已看 / 有归档&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.4;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="324" y="384" width="204" height="68" as="geometry" />
+        </mxCell>
+
+        <!-- Column 3: 按需分级加工 -->
+        <mxCell id="col3" value="" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="576" y="84" width="236" height="404" as="geometry" />
+        </mxCell>
+        <mxCell id="col3_hdr" value="&lt;b style=&quot;font-size:11.5px;color:#1B4980;&quot;&gt;03 · 按需分级加工&lt;/b&gt;" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="592" y="96" width="204" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c3_1" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;Tier 1 · B 站字幕直取&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;15m ~5s · 生成 ?t= 时间轴&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.4;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="592" y="138" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c3_2" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;Tier 1 · 正文 + Vision OCR&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;~0.35s/张 · ¥0 · 版面还原&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.4;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="592" y="220" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c3_3" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;Tier 2 · 音频 / EF4 转写&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;avconvert 压缩 → 分段 ASR&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1B4980;strokeWidth=1.4;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="592" y="302" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c3_4" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;三段式归档 archive/&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;简略介绍 + 时间轴 + 全文&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="592" y="384" width="204" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="c3_hitl" value="&lt;b style=&quot;font-size:11px;color:#92400E;&quot;&gt;遇 412 / 滑块 → 前台 HITL 接管&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;strokeWidth=1.3;dashed=1;dashPattern=5 3;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="592" y="451" width="204" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- Column 4: 阅读与外部 Agent 协作 -->
+        <mxCell id="col4" value="" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="844" y="84" width="236" height="404" as="geometry" />
+        </mxCell>
+        <mxCell id="col4_hdr" value="&lt;b style=&quot;font-size:11.5px;color:#1B4980;&quot;&gt;04 · 阅读与外部 Agent 协作&lt;/b&gt;" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="860" y="96" width="204" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c4_1" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;三栏阅读台（Notion 风）&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;封面 / 视频预览 / 配图放大&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B4980;strokeWidth=1.4;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="860" y="138" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c4_2" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#0F172A;&quot;&gt;个人读后感 notes/&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#475569;&quot;&gt;默认折叠 · Agent 只读隔离&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.4;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="860" y="220" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c4_3" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#92400E;&quot;&gt;提示词模板 + SKILL 契约&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#78350F;&quot;&gt;交给外部通用 Agent（不锁模型）&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;strokeWidth=1.5;dashed=1;dashPattern=6 3;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="860" y="302" width="204" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c4_4" value="&lt;div style=&quot;line-height:1.4;&quot;&gt;&lt;b style=&quot;font-size:12.5px;color:#FFFFFF;&quot;&gt;真实资产产出&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#E2E8F0;&quot;&gt;深度博客 / 行业调研 / 脚本&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1B4980;strokeColor=#13355E;strokeWidth=1.5;shadow=1;align=center;verticalAlign=middle;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="860" y="384" width="204" height="68" as="geometry" />
+        </mxCell>
+
+        <!-- Inter-column stage arrows -->
+        <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1B4980;strokeWidth=2.2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="col1" target="col2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1B4980;strokeWidth=2.2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="col2" target="col3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1B4980;strokeWidth=2.2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="col3" target="col4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Footer legend -->
+        <mxCell id="legend" value="&lt;span style=&quot;font-size:11px;color:#64748B;&quot;&gt;&lt;span style=&quot;color:#1B4980;&quot;&gt;●&lt;/span&gt; 本地确定性链路（零模型锁死）&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#D97706;font-weight:700;&quot;&gt;---&lt;/span&gt; 外部 Agent 协作 / HITL 人工接管&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#1B4980;&quot;&gt;■&lt;/span&gt; 最终产出资产&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#64748B;&quot;&gt;|&amp;nbsp;&amp;nbsp;原则：事实 archive/ 与主观观点 notes/ 物理隔离&lt;/span&gt;&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=PingFang SC,Microsoft YaHei,sans-serif;" vertex="1" parent="1">
+          <mxGeometry x="40" y="502" width="1040" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
